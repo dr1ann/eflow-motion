@@ -1,0 +1,56 @@
+@font-face {
+  font-family: 'FigtreeV4';
+  src: url('../../public/brand/figtree-latin-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'HostGroteskV4';
+  src: url('../../public/brand/host-grotesk-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'HostGroteskV4';
+  src: url('../../public/brand/host-grotesk-semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'HostGroteskV4';
+  src: url('../../public/brand/host-grotesk-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+.v4-root {
+  font-family: 'FigtreeV4', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #161b35;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  user-select: none;
+}
+
+.v4-root * {
+  box-sizing: border-box;
+}
+
+.v4-modal-elevation {
+  box-shadow:
+    0 2px 6px rgba(10, 16, 40, 0.06),
+    0 28px 72px -12px rgba(10, 16, 40, 0.16),
+    0 64px 128px -28px rgba(0, 0, 107, 0.14);
+}
+
+.v4-doc-elevation {
+  box-shadow:
+    0 12px 32px rgba(10, 16, 40, 0.16),
+    0 44px 92px -16px rgba(0, 115, 234, 0.22);
+}
