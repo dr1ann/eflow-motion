@@ -1,0 +1,62 @@
+@font-face {
+  font-family: 'Figtree30';
+  src: url('../../public/brand/figtree-latin-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'HostGrotesk30';
+  src: url('../../public/brand/host-grotesk-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'HostGrotesk30';
+  src: url('../../public/brand/host-grotesk-semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'HostGrotesk30';
+  src: url('../../public/brand/host-grotesk-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+.v30-root {
+  font-family: 'Figtree30', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #161b35;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  user-select: none;
+}
+
+.v30-root * {
+  box-sizing: border-box;
+}
+
+.v30-elev-soft {
+  box-shadow:
+    0 4px 12px rgba(10, 16, 40, 0.05),
+    0 24px 64px -14px rgba(10, 16, 40, 0.11);
+}
+
+.v30-elev-hero {
+  box-shadow:
+    0 6px 18px rgba(10, 16, 40, 0.06),
+    0 34px 86px -18px rgba(10, 16, 40, 0.15),
+    0 68px 136px -30px rgba(0, 0, 107, 0.10);
+}
+
+.v30-elev-float {
+  box-shadow:
+    0 12px 32px rgba(0, 115, 234, 0.16),
+    0 46px 96px -18px rgba(10, 16, 40, 0.22);
+}
